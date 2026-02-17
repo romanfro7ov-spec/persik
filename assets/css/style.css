@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(138, 250, 162);
+    color: #000000;
+    size: 25px;
+}
+
+header {
+        background-color: rgb(20, 25, 95);
+        color: white; 
+        padding: 25px;
+        text-align: center;
+}
+section {
+    background: rgb(138, 250, 162);
+    padding: 20px;
+    border-radius: 5px;
+    text-align:center;
+}
+nav a{
+    color: red;
+    text-align: left;
+    padding: 5px;
+}
